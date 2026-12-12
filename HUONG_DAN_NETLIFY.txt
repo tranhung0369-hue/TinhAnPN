@@ -1,0 +1,11 @@
+GÓI TRIỂN KHAI NETLIFY
+
+1. Giải nén toàn bộ ZIP.
+2. Đăng nhập Netlify, chọn Add new project / Deploy manually (hoặc kéo thả thư mục đã giải nén vào vùng deploy).
+3. Kéo thả thư mục chứa index.html, sw.js, manifest.webmanifest và icon.png. Không chỉ tải riêng file HTML.
+4. Sau khi Netlify cấp URL HTTPS, mở URL trên từng iPhone bằng Safari.
+5. Chọn Chia sẻ > Thêm vào Màn hình chính. Mở ứng dụng ít nhất một lần khi có Internet để tải bộ nhớ ngoại tuyến.
+
+DỮ LIỆU: Mã hiện tại lưu bằng localStorage (khóa pn1) và IndexedDB (cơ sở dữ liệu pnDB) trong trình duyệt của từng thiết bị. Không có mã gửi hồ sơ lên máy chủ hoặc đồng bộ dữ liệu giữa các máy. Không xóa dữ liệu trang web/trình duyệt nếu chưa sao lưu.
+
+LƯU Ý: Service worker lưu các tệp ứng dụng để mở lại khi ngoại tuyến. Các chức năng phụ thuộc Internet (nếu có phát sinh trong tương lai) sẽ không hoạt động khi mất mạng.
